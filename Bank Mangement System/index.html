@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SmartBank - Full Banking System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>🏦 SmartBank</h1>
+
+    <div class="auth">
+      <input type="text" id="username" placeholder="Username" />
+      <input type="password" id="password" placeholder="Password" />
+      <button onclick="register()">Create Account</button>
+      <button onclick="login()">Login</button>
+      <button onclick="logout()">Logout</button>
+    </div>
+
+    <div id="bank-section" class="hidden">
+      <h2>Welcome, <span id="user"></span>!</h2>
+      <div class="operations">
+        <input type="number" id="amount" placeholder="Amount" />
+        <button onclick="deposit()">Deposit</button>
+        <button onclick="withdraw()">Withdraw</button>
+        <button onclick="checkBalance()">Check Balance</button>
+      </div>
+
+      <div class="transfer">
+        <input type="text" id="transferTo" placeholder="Transfer to Username" />
+        <input type="number" id="transferAmount" placeholder="Amount to Transfer" />
+        <button onclick="transfer()">Transfer</button>
+      </div>
+
+      <div class="actions">
+        <button onclick="viewTransactions()">View Transactions</button>
+      </div>
+
+      <div id="output"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
